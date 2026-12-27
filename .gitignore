@@ -1,0 +1,16 @@
+# Environment & private submission worksheet
+.env
+.env.*
+!.env.example
+HACKQUEST_SUBMISSION.md
+
+# Foundry build artifacts & dependencies
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/dependencies/
+
+# Frontend build / node caches (keep web/dist/ if deploying directly or ignore if CI builds)
+web/node_modules/
+*.log
+.DS_Store
